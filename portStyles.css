@@ -1,0 +1,156 @@
+/* universal CSS */
+.verticalFlex {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.horizontalFlex {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.highlighter {
+  border: 1px solid;
+}
+a {
+  text-decoration: none;
+}
+ul {
+  list-style-type: none;
+}
+table {
+  height: 80%;
+  width: 80%;
+  /* border: 1px solid blue; */
+  border-radius: 4px;
+}
+td {
+  position: relative;
+  left: 35px;
+}
+
+/* Spicific CSS */
+
+body {
+  position: relative;
+  padding: 0px;
+  margin: 0px;
+  min-height: 100vh;
+  height: auto;
+  width: 100%;
+  gap: 10ch;
+  z-index: 1;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: -10;
+  left: -10;
+  width: 100vw;
+  height: 100vh;
+  background-image: url(./editedTransBackground.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: -1;
+  pointer-events: none;
+  background-color: rgba(65, 64, 64, 0.8);
+}
+.navButtonStyle {
+  position: relative;
+  top: 10px;
+  height: 100px;
+  width: 100px;
+  border-radius: 3em;
+  background-image: url(./contact.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.header {
+  width: 99%;
+  height: 80vh;
+}
+.center {
+  width: 99%;
+  min-height: 80vh;
+  height: auto;
+}
+.centerSection {
+  width: 100%;
+  min-height: 20vh;
+  height: auto;
+}
+.imageSection {
+  min-height: 80vh;
+  /* height: auto; */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.centerItemPicture {
+  height: 50vh;
+  width: auto;
+  padding: 5px;
+  font-size: 130%;
+  display: grid;
+  place-items: center;
+}
+.slogan {
+  width: 80%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+.artworkFrame {
+  height: auto;
+  width: auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 5px;
+}
+.firstImage {
+  background-image: url(./1.jpg);
+}
+.secondImage {
+  background-image: url(./2.jpg);
+}
+.thirdImage {
+  background-image: url(./3.jpg);
+}
+.fourthImage {
+  background-image: url(./4.jpg);
+}
+.fifthImage {
+  background-image: url(./5.jpg);
+}
+.sixthImage {
+  background-image: url(./6.jpg);
+}
+.footer {
+  width: 99%;
+  height: 30vh;
+  justify-content: space-around;
+}
+.footerButtonStyle {
+  position: relative;
+  top: 10px;
+  height: 150px;
+  width: 150px;
+  border-radius: 3em;
+  background-image: url(./editedhumble.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.socialIcon {
+  height: 50px;
+  width: 50px;
+}
